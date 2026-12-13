@@ -1,0 +1,153 @@
+<html>
+    <head>
+    <style>
+        body {
+            background-color: yellow;
+        }
+            .container{
+                display: grid;
+                grid-template-columns: 300px 1fr 1fr 1fr;
+                grid-template-rows: 70px 300px 310px 50px;
+                grid-template-areas:"nav header header header" "sidebar content content content" "sidebar card1 card2 card3" "footer footer footer footer";
+                gap: 10px;
+                background-color: yellow;
+                padding: 10px;
+                color: rgb(255, 255, 173);
+            }
+            .container div.nav{
+                grid-area: nav;
+                display: grid;
+            }
+            .container div.header{
+                grid-area: header;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-around;
+                align-items: center;
+                gap: 60px;
+                padding: 10px 40px;
+            }
+            .container div.sidebar{
+                grid-area: sidebar;
+                display: grid;
+            }
+            .container div.content{
+                grid-area: content;
+                display: grid;
+            }
+            .container div.card1{
+                grid-area: card1;
+                display: grid;
+            }
+            .container div.card2{
+                grid-area: card2;
+                display: grid;
+            }
+            .container div.card3{
+                grid-area: card3;
+                display: grid;
+            }
+            .container div.footer{
+                grid-area: footer;
+                display: grid;
+            }
+            .container div{
+                background-color: rgb(255, 255, 208);
+                padding: 10px;
+                color: black;
+                border-radius: 15px;
+                text-align: center;
+                align-items: center;
+                justify-content: center;
+            }
+            .nav {
+                font-size: 28px;
+                font-weight: bold;
+                background-color: #16b6a5;
+            }
+            .header {
+                background-color: #f43f60;
+            }
+            .header a {
+                color: black;
+                text-decoration: none;
+                font-weight: bold;
+                font-size: 18px;
+                white-space: nowrap;
+            }
+            .sidebar {
+                background-color: #13a5df;
+                color: white;
+            }
+            .content {
+                background-color: #10b889;
+                color: white;
+                font-size: 18px;
+                padding: 25px;
+            }
+            .card1, .card2, .card3 {
+                background-color: #ffc329;
+                padding: 0;
+                overflow: hidden;
+            }
+            .card1 img, .card2 img, .card3 img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                border-radius: 10px;
+                display: block;
+            }
+            .footer {
+                background-color: #8956eb;
+                color: white;
+            }
+            .sidebar ul {
+                text-align: left;
+                line-height: 2;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+        <div class="nav">
+            Дүрүүд 🍌
+        </div>
+        <div class="header">
+            <a href="minions1.html">Минионууд</a>
+            <a href="minions3.html">Амжилтын шалгуур</a>
+            <a href="minions4.html">Сонирхолтой баримтууд</a>
+        </div>
+        <div class="sidebar">
+            <h2>Миньонуудын  Дүрүүд</h2>
+            <ul>
+<li>Кевин – Зоригтой удирдагч</li>
+<li>Стюарт – Хөгжимчин</li>
+<li>Боб – Өхөөрдөм миньон</li>
+<li>Скарлетт – Муу санаатан</li>
+<li>Херб – Зохион бүтээгч</li>
+<li>Флюкс – Эрдэмтэн</li>
+            </ul>
+        </div>
+        <div class="content" id="characters">
+            <div>
+                <h2>Миньонуудын Дүрүүд! 🍌</h2>
+                <p>Миньонуудын хамгийн алдартай дүрүүд бол Кевин, Стюарт, Боб гурав юм. Кевин бол бусдыгаа удирдаж, үргэлж шинэ адал явдалд хөтөлдөг зоригтой миньон юм. Стюарт хөгжимд дуртай, гитар тоглох сонирхолтой бөгөөд хөгжилтэй зан чанартай. Боб бол хамгийн бага биетэй, өхөөрдөм бөгөөд тоглоомонд дуртай миньон юм. Тэд гурвуулаа бие биедээ тусалж, ямар ч нөхцөлд хамтдаа байж, олон хөгжилтэй адал явдал туулдаг.
+
+                </p>
+            </div>
+        </div>
+        <div class="card1" id="success">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR74_yL2KWKb3396vVwmpsDHbAkCGTUewIWYaM-oEU1Gw&s=10">
+        </div>
+        <div class="card2" id="funfacts">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGxQegmHaZW0IE3AbqpUwg0cCpREpHm1xGUFI_hRIwDg&s=10">
+        </div>
+        <div class="card3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSakASGL-r6B9VW_m_fQX9CLIY9D76dtqT8FwNeF5Z0uQ&s=10">
+        </div>
+        <div class="footer">
+            <h3>БАНАНА! 🍌 Инээмсэглэж, хөгжилтэй байгаарай!</h3>
+        </div>
+        </div>
+    </body>
+</html>
